@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --navy: #0d2552;
+  --navy2: #1a3a6b;
+  --teal: #00a091;
+  --teal2: #00c4b4;
+  --white: #ffffff;
+  --gray: #f0f4f8;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--navy);
+}
+
+/* Remove scrollbar */
+::-webkit-scrollbar { display: none; }
